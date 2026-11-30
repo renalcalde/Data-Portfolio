@@ -33,7 +33,7 @@ In this section, I will list and briefly describe my data analytics projects.
 
 | Project Link | Date | Tools | Description | Format |
 | --- | --- | --- | --- | --- |
-| 🧠 [Exploring the Relationship Between Sex and Emotional Suppression](https://github.com/renalcalde/Data-Projects/tree/main/Exploring%20the%20Relationship%20Between%20Sex%20and%20Emotional%20Suppression) <a id="exploring-the-relationship-between-sex-and-emotional-suppression"></a>| 2025 | R | Uses data from the "Midlife in the United States (MIDUS 3): Neuroscience Project, 2017-2022" study to compare levels of emotional suppression between men and women.| [Academic Research Paper](https://github.com/renalcalde/Data-Projects/blob/main/Exploring%20the%20Relationship%20Between%20Sex%20and%20Emotional%20Suppression/academic_research_paper.pdf) |
+| 🧠 [Exploring the Relationship Between Sex and Emotional Suppression](https://github.com/renalcalde/Data-Projects/tree/main/Exploring%20the%20Relationship%20Between%20Sex%20and%20Emotional%20Suppression) <a id="exploring-the-relationship-between-sex-and-emotional-suppression"></a>| Mar 2025 | R | Uses data from the "Midlife in the United States (MIDUS 3): Neuroscience Project, 2017-2022" study to compare levels of emotional suppression between men and women.| [Academic Research Paper](https://github.com/renalcalde/Data-Projects/blob/main/Exploring%20the%20Relationship%20Between%20Sex%20and%20Emotional%20Suppression/academic_research_paper.pdf) |
 
 ## Education
 University of California, Davis: Bachelor in Science, Cognitive Science (w/ a Computational Emphasis) and a minor in Psychology
