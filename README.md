@@ -31,9 +31,9 @@ In this section, I will list and briefly describe my data analytics projects.
 
 All projects use PostgreSQL
 
-| Project Link | Date | Area of Analysis | Description | Dashboard |
+| Project Link | Date | Concepts | Description | Dashboard |
 | --- | --- | --- | --- | --- |
-|💡 [8 Week SQL Challenge](https://github.com/renalcalde/Data-Projects/tree/main/8%20Week%20SQL%20Challenge) | Nov 2026 | Data analysis, data cleaning, data transformation | This repo aims to solve the [8 Week SQL Challenge](https://8weeksqlchallenge.com) by Danny Ma, from data cleaning to window functions and string manipulation. | N/A |
+|💡 [8 Week SQL Challenge](https://github.com/renalcalde/Data-Projects/tree/main/8%20Week%20SQL%20Challenge) | Nov 2026 | SQL fundementals | This repo aims to solve the [8 Week SQL Challenge](https://8weeksqlchallenge.com) by Danny Ma, from data cleaning to window functions and string manipulation. | N/A |
 |🏛️ [California Outreach Spending](https://github.com/renalcalde/Data-Projects/tree/main/California%20Outreach%20Spending) | Oct 2026 | Public spending analysis | Analyzes California’s outreach spending between 2021 and 2023 to understand which communities and media channels received more and less investment over time, and which departments and suppliers dominate this spending.| [California DGS Outreach Spend Dashboard](https://public.tableau.com/app/profile/ren.alcalde/viz/CaliforniaDGSOutreachSpendDashboard/overview2) |
 |🛒 [Sales Performance Channel](https://github.com/renalcalde/Data-Projects/tree/main/Sales%20Performance%20Channel) | Sep 2026 | Sales analysis | Analyzes retail and warehouse revenue to understand which channel drives more sales, and how that varies across item types, suppliers, and time.| [Sales Channel Performance](https://public.tableau.com/app/profile/ren.alcalde/viz/SalesChannelPerformance_17895329605830/Dashboard) |
 
@@ -41,7 +41,7 @@ All projects use PostgreSQL
 
 | Project Link | Date | Packages | Description | Format |
 | --- | --- | --- | --- | --- |
-| 🧠 [Exploring the Relationship Between Sex and Emotional Suppression](https://github.com/renalcalde/Data-Projects/tree/main/Exploring%20the%20Relationship%20Between%20Sex%20and%20Emotional%20Suppression) | Mar 2025 | hmisc, ggplot2 | Uses data from the "Midlife in the United States (MIDUS 3): Neuroscience Project, 2017-2022" study to compare levels of emotional suppression between men and women.| [Academic Research Paper](https://github.com/renalcalde/Data-Projects/blob/main/Exploring%20the%20Relationship%20Between%20Sex%20and%20Emotional%20Suppression/academic_research_paper.pdf) |
+| 🧠 [Exploring the Relationship Between Sex and Emotional Suppression](https://github.com/renalcalde/Data-Projects/tree/main/Exploring%20the%20Relationship%20Between%20Sex%20and%20Emotional%20Suppression) | Mar 2025 | Hmisc, ggplot2 | Uses data from the "Midlife in the United States (MIDUS 3): Neuroscience Project, 2017-2022" study to compare levels of emotional suppression between men and women.| [Academic Research Paper](https://github.com/renalcalde/Data-Projects/blob/main/Exploring%20the%20Relationship%20Between%20Sex%20and%20Emotional%20Suppression/academic_research_paper.pdf) |
 
 ## Education
 University of California, Davis: Bachelor in Science, Cognitive Science (w/ a Computational Emphasis) and a minor in Psychology
