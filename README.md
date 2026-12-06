@@ -29,7 +29,7 @@ In this section, I will list and briefly describe my data analytics projects.
 
 ### SQL
 
-All projects use PostgreSQL
+*All projects use PostgreSQL*
 
 | Project Link | Date | Concepts | Description | Dashboard |
 | --- | --- | --- | --- | --- |
