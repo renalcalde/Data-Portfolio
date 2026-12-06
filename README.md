@@ -25,7 +25,7 @@ In this section, I will list and briefly describe my data analytics projects.
 
 | Project Link | Date | Libraries | Description | Dashboard |
 | --- | --- | --- | --- | --- |
-|🎓 [College Student Health Analysis](https://github.com/renalcalde/Data-Projects/blob/main/College%20Student%20Health%20Analysis/student_health.ipynb) <a id="8-week-sql-challenge"></a>| Dec 2026 | Pandas, NumPy, Matplotlib | A remake of my first data project, analyzing 50,000 student health records in Python and Tableau to find which lifestyle factors are most associated with health condition.| [College Student Health Analysis](https://public.tableau.com/app/profile/ren.alcalde/viz/CollegeStudentHealthAnalysis/dashboard) |
+|🎓 [College Student Health Analysis](https://github.com/renalcalde/Data-Projects/blob/main/College%20Student%20Health%20Analysis/student_health.ipynb) <a id="8-week-sql-challenge"></a>| Dec 2026 | pandas, numpy, matplotlib | A remake of my first data project, analyzing 50,000 student health records in Python and Tableau to find which lifestyle factors are most associated with health condition.| [College Student Health Analysis](https://public.tableau.com/app/profile/ren.alcalde/viz/CollegeStudentHealthAnalysis/dashboard) |
 
 ### SQL
 
@@ -39,9 +39,9 @@ All projects use PostgreSQL
 
 ### R
 
-| Project Link | Date | Tools | Description | Format |
+| Project Link | Date | Packages | Description | Format |
 | --- | --- | --- | --- | --- |
-| 🧠 [Exploring the Relationship Between Sex and Emotional Suppression](https://github.com/renalcalde/Data-Projects/tree/main/Exploring%20the%20Relationship%20Between%20Sex%20and%20Emotional%20Suppression) | Mar 2025 | R | Uses data from the "Midlife in the United States (MIDUS 3): Neuroscience Project, 2017-2022" study to compare levels of emotional suppression between men and women.| [Academic Research Paper](https://github.com/renalcalde/Data-Projects/blob/main/Exploring%20the%20Relationship%20Between%20Sex%20and%20Emotional%20Suppression/academic_research_paper.pdf) |
+| 🧠 [Exploring the Relationship Between Sex and Emotional Suppression](https://github.com/renalcalde/Data-Projects/tree/main/Exploring%20the%20Relationship%20Between%20Sex%20and%20Emotional%20Suppression) | Mar 2025 | hmisc, ggplot2 | Uses data from the "Midlife in the United States (MIDUS 3): Neuroscience Project, 2017-2022" study to compare levels of emotional suppression between men and women.| [Academic Research Paper](https://github.com/renalcalde/Data-Projects/blob/main/Exploring%20the%20Relationship%20Between%20Sex%20and%20Emotional%20Suppression/academic_research_paper.pdf) |
 
 ## Education
 University of California, Davis: Bachelor in Science, Cognitive Science (w/ a Computational Emphasis) and a minor in Psychology
