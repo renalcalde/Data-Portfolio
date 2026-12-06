@@ -25,7 +25,7 @@ In this section, I will list and briefly describe my data analytics projects.
 
 | Project Link | Date | Libraries | Description | Format |
 | --- | --- | --- | --- | --- |
-|🎓 [College Student Health Analysis](https://github.com/renalcalde/Data-Projects/blob/main/College%20Student%20Health%20Analysis/student_health.ipynb) <a id="8-week-sql-challenge"></a>| Dec 2026 | Pandas, NumPy, Matplotlib | A remake of my first data project, analyzing 50,000 student health records in Python and Tableau to find which lifestyle factors are most associated with health condition.| [College Student Health Analysis (v2)](https://public.tableau.com/app/profile/ren.alcalde/viz/CollegeStudentHealthAnalysis/dashboard) |
+|🎓 [College Student Health Analysis](https://github.com/renalcalde/Data-Projects/blob/main/College%20Student%20Health%20Analysis/student_health.ipynb) <a id="8-week-sql-challenge"></a>| Dec 2026 | Pandas, NumPy, Matplotlib | A remake of my first data project, analyzing 50,000 student health records in Python and Tableau to find which lifestyle factors are most associated with health condition.| [College Student Health Analysis](https://public.tableau.com/app/profile/ren.alcalde/viz/CollegeStudentHealthAnalysis/dashboard) |
 
 ### SQL
 
