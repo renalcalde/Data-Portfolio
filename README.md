@@ -23,17 +23,19 @@ In this section, I will list and briefly describe my data analytics projects.
 
 ### Python
 
-| Project Link | Date | Libraries | Description | Format |
+| Project Link | Date | Libraries | Description | Dashboard |
 | --- | --- | --- | --- | --- |
 |🎓 [College Student Health Analysis](https://github.com/renalcalde/Data-Projects/blob/main/College%20Student%20Health%20Analysis/student_health.ipynb) <a id="8-week-sql-challenge"></a>| Dec 2026 | Pandas, NumPy, Matplotlib | A remake of my first data project, analyzing 50,000 student health records in Python and Tableau to find which lifestyle factors are most associated with health condition.| [College Student Health Analysis](https://public.tableau.com/app/profile/ren.alcalde/viz/CollegeStudentHealthAnalysis/dashboard) |
 
 ### SQL
 
-| Project Link | Date | Tools | Description | Format |
+All projects use PostgreSQL
+
+| Project Link | Date | Area of Analysis | Description | Dashboard |
 | --- | --- | --- | --- | --- |
-|💡 [8 Week SQL Challenge](https://github.com/renalcalde/Data-Projects/tree/main/8%20Week%20SQL%20Challenge) | Nov 2026 | PostgreSQL | This repo aims to solve the [8 Week SQL Challenge](https://8weeksqlchallenge.com) by Danny Ma, from data cleaning to window functions and string manipulation. | [GitHub repo](https://github.com/renalcalde/Data-Projects/tree/main/8%20Week%20SQL%20Challenge) |
-|🏛️ [California Outreach Spending](https://github.com/renalcalde/Data-Projects/tree/main/California%20Outreach%20Spending) | Oct 2026 | PostgreSQL, Tableau | Analyzes California’s outreach spending between 2021 and 2023 to understand which communities and media channels received more and less investment over time, and which departments and suppliers dominate this spending.| [California DGS Outreach Spend Dashboard](https://public.tableau.com/app/profile/ren.alcalde/viz/CaliforniaDGSOutreachSpendDashboard/overview2) |
-|🛒 [Sales Performance Channel](https://github.com/renalcalde/Data-Projects/tree/main/Sales%20Performance%20Channel) | Sep 2026 | PostgreSQL, Tableau | Analyzes retail and warehouse revenue to understand which channel drives more sales, and how that varies across item types, suppliers, and time.| [Sales Channel Performance](https://public.tableau.com/app/profile/ren.alcalde/viz/SalesChannelPerformance_17895329605830/Dashboard) |
+|💡 [8 Week SQL Challenge](https://github.com/renalcalde/Data-Projects/tree/main/8%20Week%20SQL%20Challenge) | Nov 2026 | Data analysis, data cleaning, data transformation | This repo aims to solve the [8 Week SQL Challenge](https://8weeksqlchallenge.com) by Danny Ma, from data cleaning to window functions and string manipulation. | N/A |
+|🏛️ [California Outreach Spending](https://github.com/renalcalde/Data-Projects/tree/main/California%20Outreach%20Spending) | Oct 2026 | Public spending analysis | Analyzes California’s outreach spending between 2021 and 2023 to understand which communities and media channels received more and less investment over time, and which departments and suppliers dominate this spending.| [California DGS Outreach Spend Dashboard](https://public.tableau.com/app/profile/ren.alcalde/viz/CaliforniaDGSOutreachSpendDashboard/overview2) |
+|🛒 [Sales Performance Channel](https://github.com/renalcalde/Data-Projects/tree/main/Sales%20Performance%20Channel) | Sep 2026 | Sales analysis | Analyzes retail and warehouse revenue to understand which channel drives more sales, and how that varies across item types, suppliers, and time.| [Sales Channel Performance](https://public.tableau.com/app/profile/ren.alcalde/viz/SalesChannelPerformance_17895329605830/Dashboard) |
 
 ### R
 
